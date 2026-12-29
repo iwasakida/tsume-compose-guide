@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="364" height="376" viewBox="0 0 364 376" font-family="sans-serif" text-anchor="middle" fill="#322718">
+<rect width="364" height="376" rx="10" fill="#fff9ed"/>
+<rect x="14" y="32" width="306" height="306" fill="#f7dba4"/>
+<path d="M14 32h306 M14 32v306" stroke="#73583a"/>
+<text x="31" y="23">9</text><text x="341" y="55">一</text>
+<path d="M14 66h306 M48 32v306" stroke="#73583a"/>
+<text x="65" y="23">8</text><text x="341" y="89">二</text>
+<path d="M14 100h306 M82 32v306" stroke="#73583a"/>
+<text x="99" y="23">7</text><text x="341" y="123">三</text>
+<path d="M14 134h306 M116 32v306" stroke="#73583a"/>
+<text x="133" y="23">6</text><text x="341" y="157">四</text>
+<path d="M14 168h306 M150 32v306" stroke="#73583a"/>
+<text x="167" y="23">5</text><text x="341" y="191">五</text>
+<path d="M14 202h306 M184 32v306" stroke="#73583a"/>
+<text x="201" y="23">4</text><text x="341" y="225">六</text>
+<path d="M14 236h306 M218 32v306" stroke="#73583a"/>
+<text x="235" y="23">3</text><text x="341" y="259">七</text>
+<path d="M14 270h306 M252 32v306" stroke="#73583a"/>
+<text x="269" y="23">2</text><text x="341" y="293">八</text>
+<path d="M14 304h306 M286 32v306" stroke="#73583a"/>
+<text x="303" y="23">1</text><text x="341" y="327">九</text>
+<path d="M14 338h306 M320 32v306" stroke="#73583a"/>
+<g transform="translate(235 49) rotate(180)"><path d="M0 -15L12 -11L14 14H-14L-12 -11Z" fill="#ffefc8" stroke="#7c5628"/><text y="9" font-size="21" font-weight="bold">歩</text></g>
+<g transform="translate(269 83) rotate(0)"><path d="M0 -15L12 -11L14 14H-14L-12 -11Z" fill="#ffefc8" stroke="#7c5628"/><text y="9" font-size="21" font-weight="bold">歩</text></g>
+<g transform="translate(303 83) rotate(180)"><path d="M0 -15L12 -11L14 14H-14L-12 -11Z" fill="#ffefc8" stroke="#7c5628"/><text y="9" font-size="21" font-weight="bold">玉</text></g>
+<g transform="translate(269 117) rotate(0)"><path d="M0 -15L12 -11L14 14H-14L-12 -11Z" fill="#ffefc8" stroke="#7c5628"/><text y="9" font-size="21" font-weight="bold">香</text></g>
+<g transform="translate(303 117) rotate(0)"><path d="M0 -15L12 -11L14 14H-14L-12 -11Z" fill="#ffefc8" stroke="#7c5628"/><text y="9" font-size="21" font-weight="bold">桂</text></g>
+<g transform="translate(201 151) rotate(0)"><path d="M0 -15L12 -11L14 14H-14L-12 -11Z" fill="#ffefc8" stroke="#7c5628"/><text y="9" font-size="21" font-weight="bold">龍</text></g>
+<g transform="translate(235 151) rotate(0)"><path d="M0 -15L12 -11L14 14H-14L-12 -11Z" fill="#ffefc8" stroke="#7c5628"/><text y="9" font-size="21" font-weight="bold">金</text></g>
+<g transform="translate(167 185) rotate(0)"><path d="M0 -15L12 -11L14 14H-14L-12 -11Z" fill="#ffefc8" stroke="#7c5628"/><text y="9" font-size="21" font-weight="bold">角</text></g>
+<g transform="translate(303 219) rotate(0)"><path d="M0 -15L12 -11L14 14H-14L-12 -11Z" fill="#ffefc8" stroke="#7c5628"/><text y="9" font-size="21" font-weight="bold">角</text></g>
+<text x="167" y="364" font-size="17">攻方の持駒　桂 歩</text></svg>

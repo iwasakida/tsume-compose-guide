@@ -1,0 +1,11 @@
+{
+  "name": "tsume-compose-guide",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "compose": "node compose.mjs",
+    "test": "node --test"
+  },
+  "dependencies": { "tsshogi": "2.3.4" }
+}
